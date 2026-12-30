@@ -1,0 +1,156 @@
+.contact-section {
+  padding: 110px 8%;
+  background: #F7F6F2;
+  scroll-margin-top: 90px;
+}
+
+.contact-container {
+  max-width: 1400px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 90px;
+  align-items: start;
+}
+
+.contact-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #82947B;
+}
+
+.contact-info h2 {
+  font-size: clamp(40px, 4.5vw, 62px);
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  margin: 25px 0;
+  color: #252925;
+}
+
+.contact-info h2 span {
+  color: #82947B;
+}
+
+.contact-info > p {
+  max-width: 480px;
+  color: #6C726B;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.contact-details {
+  margin-top: 60px;
+}
+
+.contact-detail {
+  padding: 24px 0;
+  border-bottom: 1px solid #DADDD6;
+}
+
+.contact-detail span {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #82947B;
+  margin-bottom: 10px;
+}
+
+.contact-detail strong {
+  font-size: 17px;
+  color: #252925;
+}
+
+.contact-form-card {
+  background: #FFFFFF;
+  border: 1px solid #E7E8E3;
+  border-radius: 24px;
+  padding: 42px;
+}
+
+.contact-form-header {
+  display: flex;
+  justify-content: space-between;
+  color: #82947B;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.contact-form-card h3 {
+  font-size: 28px;
+  margin: 25px 0 35px;
+  color: #252925;
+}
+
+.contact-field {
+  margin-bottom: 22px;
+}
+
+.contact-field label {
+  display: block;
+  margin-bottom: 9px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.contact-field input,
+.contact-field textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #DADDD6;
+  border-radius: 11px;
+  background: #FFFFFF;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.contact-field input:focus,
+.contact-field textarea:focus {
+  outline: none;
+  border-color: #82947B;
+}
+
+.contact-submit {
+  width: 100%;
+  padding: 16px;
+  background: #252925;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.contact-submit:hover {
+  background: #414A40;
+}
+
+.contact-success {
+  background: #E7F3EA;
+  color: #286140;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .contact-section {
+    padding: 80px 6%;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-section {
+    padding: 65px 5%;
+  }
+
+  .contact-form-card {
+    padding: 25px;
+  }
+}

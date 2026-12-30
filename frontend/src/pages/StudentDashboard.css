@@ -1,0 +1,200 @@
+.student-welcome {
+  background: #252925;
+  color: white;
+  border-radius: 24px;
+  padding: 38px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+
+.student-eyebrow {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #A8B8A0;
+  font-weight: 700;
+}
+
+.student-welcome h1 {
+  font-size: clamp(28px, 3vw, 42px);
+  margin: 18px 0 12px;
+}
+
+.student-welcome h1 span {
+  color: #A8B8A0;
+}
+
+.student-welcome p {
+  color: #D8DDD5;
+  font-size: 14px;
+}
+
+.student-week-badge {
+  background: #3B423A;
+  padding: 22px;
+  border-radius: 16px;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #A8B8A0;
+  text-align: center;
+}
+
+.student-week-badge strong {
+  display: block;
+  color: white;
+  font-size: 24px;
+  margin-top: 10px;
+}
+
+.student-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin: 25px 0;
+}
+
+.student-stat-card {
+  background: white;
+  border: 1px solid #E7E8E3;
+  border-radius: 18px;
+  padding: 25px;
+}
+
+.student-stat-card > span {
+  font-size: 12px;
+  color: #82947B;
+}
+
+.student-stat-card h2 {
+  font-size: 32px;
+  margin: 15px 0 8px;
+}
+
+.student-stat-card p {
+  font-size: 12px;
+  color: #6C726B;
+  margin: 0;
+}
+
+.student-dashboard-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 20px;
+}
+
+.student-panel {
+  background: white;
+  border: 1px solid #E7E8E3;
+  border-radius: 20px;
+  padding: 30px;
+}
+
+.student-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.student-panel-header span {
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: #82947B;
+}
+
+.student-panel-header h3 {
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+.student-progress-track {
+  height: 9px;
+  background: #E7E8E3;
+  border-radius: 20px;
+  margin: 40px 0 25px;
+  overflow: hidden;
+}
+
+.student-progress-fill {
+  width: 25%;
+  height: 100%;
+  background: #82947B;
+  border-radius: 20px;
+}
+
+.student-weeks {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 8px;
+}
+
+.student-week {
+  padding: 12px 0;
+  text-align: center;
+  background: #F7F6F2;
+  border-radius: 9px;
+  font-size: 11px;
+  color: #6C726B;
+}
+
+.student-week.completed {
+  background: #E7EEE5;
+  color: #426443;
+}
+
+.student-week.current {
+  background: #252925;
+  color: white;
+}
+
+.student-review-score {
+  font-size: 48px;
+  font-weight: 700;
+  margin: 25px 0 10px;
+}
+
+.student-review-score span {
+  font-size: 18px;
+  color: #82947B;
+}
+
+.student-review-panel p {
+  color: #6C726B;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.student-review-panel button {
+  margin-top: 20px;
+  padding: 13px 20px;
+  border: none;
+  background: #252925;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+@media (max-width: 1100px) {
+  .student-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .student-dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .student-welcome {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .student-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .student-weeks {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
