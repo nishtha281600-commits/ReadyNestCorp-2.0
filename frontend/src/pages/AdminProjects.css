@@ -1,0 +1,390 @@
+.admin-projects-page {
+  width: 100%;
+}
+
+.ap-intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+.ap-label {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #82947B;
+  font-weight: 700;
+}
+
+.ap-intro h1 {
+  font-size: clamp(28px, 3vw, 38px);
+  margin: 15px 0;
+  color: #252925;
+}
+
+.ap-intro p {
+  color: #6C726B;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.ap-create,
+.ap-submit {
+  padding: 15px 24px;
+  background: #252925;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ap-message {
+  background: #E7EEE5;
+  color: #426443;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+/* Statistics */
+
+.ap-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.ap-stat {
+  background: white;
+  border: 1px solid #E7E8E3;
+  border-radius: 18px;
+  padding: 25px;
+}
+
+.ap-stat span {
+  font-size: 12px;
+  color: #82947B;
+}
+
+.ap-stat h2 {
+  font-size: 32px;
+  margin: 15px 0 0;
+}
+
+/* Filters */
+
+.ap-toolbar {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.ap-toolbar input,
+.ap-toolbar select {
+  padding: 14px;
+  border: 1px solid #E7E8E3;
+  border-radius: 11px;
+  background: white;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.ap-toolbar input {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Project Cards */
+
+.ap-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.ap-card {
+  background: white;
+  border: 1px solid #E7E8E3;
+  border-radius: 22px;
+  padding: 30px;
+}
+
+.ap-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.ap-card-top > span:first-child {
+  color: #82947B;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.ap-status {
+  padding: 8px 13px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.ap-status.published {
+  background: #E7EEE5;
+  color: #426443;
+}
+
+.ap-status.draft {
+  background: #FFF2D8;
+  color: #996B22;
+}
+
+.ap-card h2 {
+  font-size: 25px;
+  margin: 30px 0 12px;
+}
+
+.ap-description {
+  color: #6C726B;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.ap-details {
+  margin-top: 25px;
+  border-top: 1px solid #E7E8E3;
+}
+
+.ap-details > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 17px 0;
+  border-bottom: 1px solid #E7E8E3;
+}
+
+.ap-details span {
+  color: #6C726B;
+  font-size: 13px;
+}
+
+.ap-details strong {
+  font-size: 13px;
+  text-align: right;
+}
+
+.ap-requirements {
+  margin: 25px 0;
+}
+
+.ap-requirements h3 {
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.ap-requirements ul {
+  padding-left: 20px;
+}
+
+.ap-requirements li {
+  color: #6C726B;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.ap-requirements p {
+  color: #6C726B;
+  font-size: 13px;
+}
+
+.ap-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.ap-actions button {
+  flex: 1;
+  padding: 13px;
+  background: #252925;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.ap-actions .ap-secondary {
+  background: #E7E8E3;
+  color: #252925;
+}
+
+.ap-actions .ap-delete {
+  background: #FBE8E8;
+  color: #A94C4C;
+}
+
+.ap-empty {
+  background: white;
+  border-radius: 20px;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.ap-empty p {
+  color: #6C726B;
+}
+
+/* Modal */
+
+.ap-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.ap-modal {
+  position: relative;
+  width: 100%;
+  max-width: 620px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: white;
+  border-radius: 22px;
+  padding: 40px;
+}
+
+.ap-modal-close {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.ap-modal h2 {
+  margin: 15px 0 30px;
+}
+
+.ap-field {
+  margin-bottom: 20px;
+}
+
+.ap-field label {
+  display: block;
+  margin-bottom: 9px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.ap-field input,
+.ap-field select,
+.ap-field textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #DADDD6;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.ap-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.ap-requirement-input {
+  display: flex;
+  gap: 10px;
+}
+
+.ap-requirement-input button {
+  padding: 0 20px;
+  background: #252925;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.ap-requirement-list {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ap-requirement-list > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 12px;
+  background: #F7F6F2;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.ap-requirement-list button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.ap-submit {
+  width: 100%;
+}
+
+@media (max-width: 1100px) {
+  .ap-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ap-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .ap-intro,
+  .ap-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ap-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .ap-card,
+  .ap-modal {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ap-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .ap-actions {
+    flex-direction: column;
+  }
+}

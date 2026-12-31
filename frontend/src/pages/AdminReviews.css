@@ -1,0 +1,167 @@
+.review-management {
+  width: 100%;
+}
+
+.review-management-heading {
+  margin-bottom: 35px;
+}
+
+.review-management-heading > span,
+.review-management-top > span:first-child {
+  color: #82947B;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.review-management-heading h1 {
+  font-size: clamp(28px, 3vw, 38px);
+  margin: 15px 0;
+  color: #252925;
+}
+
+.review-management-heading p,
+.review-management-card > p {
+  color: #6C726B;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.review-management-message {
+  padding: 15px;
+  background: #E7EEE5;
+  color: #426443;
+  border-radius: 12px;
+}
+
+.review-management-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.review-management-stat {
+  background: white;
+  border: 1px solid #E7E8E3;
+  border-radius: 18px;
+  padding: 25px;
+}
+
+.review-management-stat span {
+  color: #82947B;
+  font-size: 12px;
+}
+
+.review-management-stat h2 {
+  font-size: 32px;
+  margin: 15px 0 0;
+}
+
+.review-management-toolbar {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.review-management-toolbar input,
+.review-management-toolbar select,
+.review-management-details select {
+  padding: 14px;
+  border: 1px solid #E7E8E3;
+  border-radius: 11px;
+  background: white;
+  font-family: inherit;
+}
+
+.review-management-toolbar input {
+  flex: 1;
+  min-width: 0;
+}
+
+.review-management-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.review-management-card,
+.review-management-empty {
+  background: white;
+  border: 1px solid #E7E8E3;
+  border-radius: 22px;
+  padding: 30px;
+}
+
+.review-management-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.review-management-badge {
+  background: #E7EEE5;
+  color: #426443;
+  padding: 9px 14px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.review-management-card h2 {
+  font-size: 24px;
+  margin: 30px 0 12px;
+}
+
+.review-management-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  border-top: 1px solid #E7E8E3;
+  padding-top: 25px;
+  margin-top: 25px;
+}
+
+.review-management-details span {
+  font-size: 13px;
+  color: #6C726B;
+}
+
+.review-management-result {
+  background: #F7F6F2;
+  border-radius: 14px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.review-management-result p {
+  font-size: 13px;
+  color: #6C726B;
+}
+
+@media (max-width: 1100px) {
+  .review-management-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .review-management-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .review-management-toolbar,
+  .review-management-details {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .review-management-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .review-management-card {
+    padding: 22px;
+  }
+}

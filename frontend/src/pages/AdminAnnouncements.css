@@ -1,0 +1,333 @@
+.ann-page {
+  width: 100%;
+}
+
+.ann-intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+.ann-label {
+  color: #82947B;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.ann-intro h1 {
+  font-size: clamp(28px, 3vw, 38px);
+  margin: 15px 0;
+  color: #252925;
+}
+
+.ann-intro p {
+  color: #6C726B;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.ann-primary,
+.ann-submit {
+  padding: 15px 24px;
+  background: #252925;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ann-message {
+  background: #E7EEE5;
+  color: #426443;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.ann-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.ann-stat {
+  background: white;
+  border: 1px solid #E7E8E3;
+  border-radius: 18px;
+  padding: 25px;
+}
+
+.ann-stat span {
+  color: #82947B;
+  font-size: 12px;
+}
+
+.ann-stat h2 {
+  font-size: 32px;
+  margin: 15px 0 0;
+}
+
+.ann-toolbar {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.ann-toolbar input,
+.ann-toolbar select {
+  padding: 14px;
+  border: 1px solid #E7E8E3;
+  border-radius: 11px;
+  background: white;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.ann-toolbar input {
+  flex: 1;
+  min-width: 0;
+}
+
+.ann-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.ann-card {
+  background: white;
+  border: 1px solid #E7E8E3;
+  border-radius: 22px;
+  padding: 35px;
+}
+
+.ann-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.ann-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.ann-priority,
+.ann-status {
+  padding: 8px 13px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.ann-priority.normal {
+  background: #EDF0F4;
+  color: #65758A;
+}
+
+.ann-priority.important {
+  background: #FFF2D8;
+  color: #996B22;
+}
+
+.ann-priority.urgent {
+  background: #FBE8E8;
+  color: #A94C4C;
+}
+
+.ann-status.published {
+  background: #E7EEE5;
+  color: #426443;
+}
+
+.ann-status.draft {
+  background: #F7F6F2;
+  color: #6C726B;
+}
+
+.ann-date {
+  color: #82947B;
+  font-size: 12px;
+}
+
+.ann-card h2 {
+  font-size: 25px;
+  margin: 30px 0 15px;
+}
+
+.ann-description {
+  color: #6C726B;
+  font-size: 14px;
+  line-height: 1.9;
+  white-space: pre-wrap;
+}
+
+.ann-card-details {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 0;
+  margin-top: 25px;
+  border-top: 1px solid #E7E8E3;
+  border-bottom: 1px solid #E7E8E3;
+}
+
+.ann-card-details span {
+  color: #6C726B;
+  font-size: 13px;
+}
+
+.ann-card-details strong {
+  font-size: 13px;
+}
+
+.ann-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.ann-actions button {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  border-radius: 11px;
+  background: #252925;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ann-actions .ann-secondary {
+  background: #E7E8E3;
+  color: #252925;
+}
+
+.ann-actions .ann-delete {
+  background: #FBE8E8;
+  color: #A94C4C;
+}
+
+.ann-empty {
+  background: white;
+  border-radius: 20px;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.ann-empty p {
+  color: #6C726B;
+}
+
+.ann-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.ann-modal {
+  position: relative;
+  background: white;
+  width: 100%;
+  max-width: 620px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 40px;
+  border-radius: 22px;
+}
+
+.ann-modal-close {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.ann-modal h2 {
+  margin: 15px 0 30px;
+}
+
+.ann-field {
+  margin-bottom: 20px;
+}
+
+.ann-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.ann-field input,
+.ann-field textarea,
+.ann-field select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #DADDD6;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.ann-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.ann-submit {
+  width: 100%;
+}
+
+@media (max-width: 1100px) {
+  .ann-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .ann-intro,
+  .ann-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .ann-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .ann-card,
+  .ann-modal {
+    padding: 22px;
+  }
+
+  .ann-actions {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .ann-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .ann-card-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

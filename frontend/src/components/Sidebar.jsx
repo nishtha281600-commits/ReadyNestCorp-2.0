@@ -10,6 +10,7 @@ const menuItems = [
   { label: "Reviews & Feedback", icon: "☆", path: "/student/reviews" },
   { label: "Notifications", icon: "♧", path: "/student/notifications" },
   { label: "Profile & Settings", icon: "⚙", path: "/student/profile" },
+  { label: "Announcements",icon: "♧",path: "/student/announcements",},
 ];
 
 function Sidebar() {

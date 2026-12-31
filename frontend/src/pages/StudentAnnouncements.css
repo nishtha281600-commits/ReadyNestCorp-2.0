@@ -1,0 +1,111 @@
+.sa-page {
+  width: 100%;
+}
+
+.sa-intro {
+  margin-bottom: 35px;
+}
+
+.sa-label {
+  color: #82947B;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.sa-intro h1 {
+  font-size: clamp(28px, 3vw, 38px);
+  margin: 15px 0;
+}
+
+.sa-intro p {
+  color: #6C726B;
+  font-size: 14px;
+}
+
+.sa-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.sa-card {
+  background: white;
+  border: 1px solid #E7E8E3;
+  border-radius: 22px;
+  padding: 35px;
+}
+
+.sa-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.sa-priority {
+  padding: 9px 14px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.sa-priority.normal {
+  background: #EDF0F4;
+  color: #65758A;
+}
+
+.sa-priority.important {
+  background: #FFF2D8;
+  color: #996B22;
+}
+
+.sa-priority.urgent {
+  background: #FBE8E8;
+  color: #A94C4C;
+}
+
+.sa-meta time {
+  font-size: 12px;
+  color: #82947B;
+}
+
+.sa-card h2 {
+  font-size: 25px;
+  margin: 30px 0 15px;
+}
+
+.sa-card p {
+  color: #6C726B;
+  font-size: 14px;
+  line-height: 1.9;
+  white-space: pre-wrap;
+}
+
+.sa-batch {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 10px 15px;
+  background: #E7EEE5;
+  color: #426443;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.sa-empty {
+  background: white;
+  border: 1px solid #E7E8E3;
+  border-radius: 22px;
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.sa-empty p {
+  color: #6C726B;
+}
+
+@media (max-width: 600px) {
+  .sa-card {
+    padding: 22px;
+  }
+}

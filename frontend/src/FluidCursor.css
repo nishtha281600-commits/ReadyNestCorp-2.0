@@ -1,0 +1,32 @@
+.fluid-cursor {
+  position: fixed;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  z-index: 9999;
+  pointer-events: none;
+
+  background: transparent;
+
+  opacity: 1;
+
+  filter: blur(3px);
+
+  mix-blend-mode: multiply;
+
+  image-rendering: auto;
+}
+
+@media (pointer: coarse) {
+  .fluid-cursor {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fluid-cursor {
+    display: none;
+  }
+}

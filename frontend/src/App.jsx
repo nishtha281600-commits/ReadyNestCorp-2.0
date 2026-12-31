@@ -14,12 +14,27 @@ import MyProjects from "./pages/MyProjects";
 import Reviews from "./pages/Reviews";
 import Attendance from "./pages/Attendance";
 import LearningResources from "./pages/LearningResources";
+import FluidCursor from "./FluidCursor";
+import Notifications from "./pages/Notifications";
+import Profile from "./pages/Profile";
+import AdminDashboard from "./pages/AdminDashboard";
+import AdminStudents from "./pages/AdminStudents";
+import AdminBatches from "./pages/AdminBatches";
+import AdminCalendar from "./pages/AdminCalendar";
+import AdminAttendance from "./pages/AdminAttendance";
+import AdminProjects from "./pages/AdminProjects";
+import AdminResources from "./pages/AdminResources";
+import AdminAnnouncements from "./pages/AdminAnnouncements";
+import StudentAnnouncements from "./pages/StudentAnnouncements";
+import AdminReviews from "./pages/AdminReviews";
+import ReviewerDashboard from "./pages/ReviewerDashboard";
+import AdminSettings from "./pages/AdminSettings";
 
 function Home() {
   return (
     <>
       <Navbar />
-
+      <FluidCursor />
       <Hero />
       <About />
       <Services />
@@ -61,6 +76,58 @@ function App() {
          <Route path="/student/projects" element={<MyProjects />} />
       <Route path="/student/calendar" element={<WeeklyCalendar />}/>
       <Route path="/student/reviews" element={<Reviews />} />
+      <Route
+  path="/student/notifications"
+  element={<Notifications />}
+/>
+<Route path="/student/profile" element={<Profile />} />
+<Route path="/admin" element={<AdminDashboard />} />
+<Route
+  path="/admin/students"
+  element={<AdminStudents />}
+/>
+<Route
+  path="/admin/batches"
+  element={<AdminBatches />}
+/>
+<Route
+  path="/admin/calendar"
+  element={<AdminCalendar />}
+/>
+<Route
+  path="/admin/attendance"
+  element={<AdminAttendance />}
+/>
+<Route
+  path="/admin/projects"
+  element={<AdminProjects />}
+/>
+<Route
+  path="/admin/resources"
+  element={<AdminResources />}
+/>
+<Route
+  path="/admin/announcements"
+  element={<AdminAnnouncements />}
+/>
+
+<Route
+  path="/student/announcements"
+  element={<StudentAnnouncements />}
+/>
+<Route
+  path="/admin/reviews"
+  element={<AdminReviews />}
+/>
+
+<Route
+  path="/reviewer"
+  element={<ReviewerDashboard />}
+/>
+<Route
+  path="/admin/settings"
+  element={<AdminSettings />}
+/>
 </Routes>
     </BrowserRouter>
   );
